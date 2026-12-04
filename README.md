@@ -2,10 +2,22 @@
 
 一款面向数学教学与学习的桌面绘图软件，支持二维函数、圆锥曲线、几何作图与三维立体图形。
 
-## 下载
+<p align="center">
+  <a href="https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/latest">
+    <img src="https://img.shields.io/badge/下载-最新版本-brightgreen?style=for-the-badge&logo=windows" alt="Download latest">
+  </a>
+  <img src="https://img.shields.io/badge/平台-Windows%2010%2F11%2064位-blue?style=for-the-badge" alt="Platform">
+  <img src="https://img.shields.io/badge/版本-v1.0.0-orange?style=for-the-badge" alt="Version">
+</p>
 
-- 最新版本（Windows 64 位）：[前往 Releases 页面下载](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/latest)
-- 直接下载 v1.0.0：[MathDrawingTool-1.0.0-win64.zip](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/download/v1.0.0/MathDrawingTool-1.0.0-win64.zip)（约 25 MB）
+## ⬇️ 下载安装
+
+| 方式 | 链接 |
+|---|---|
+| **推荐：最新版本** | **[前往 Releases 页面下载](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/latest)** |
+| 直接下载 v1.0.0 | [MathDrawingTool-1.0.0-win64.zip](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/download/v1.0.0/MathDrawingTool-1.0.0-win64.zip)（约 25 MB） |
+
+> 解压后双击 `MathDrawingTool.exe` 即可运行，**无需安装 Qt 或其他运行库**。
 
 ## 运行要求
 
