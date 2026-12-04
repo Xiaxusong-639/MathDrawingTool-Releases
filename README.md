@@ -2,6 +2,11 @@
 
 一款面向数学教学与学习的桌面绘图软件，支持二维函数、圆锥曲线、几何作图与三维立体图形。
 
+## 下载
+
+- 最新版本（Windows 64 位）：[前往 Releases 页面下载](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/latest)
+- 直接下载 v1.0.0：[MathDrawingTool-1.0.0-win64.zip](https://github.com/Xiaxusong-639/MathDrawingTool-Releases/releases/download/v1.0.0/MathDrawingTool-1.0.0-win64.zip)（约 25 MB）
+
 ## 运行要求
 
 - Windows 10 / 11（64 位）
